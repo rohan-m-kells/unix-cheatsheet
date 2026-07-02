@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>macOS Terminal Commands – Category Cheat Sheet</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background:#0b0c10; color:#c5c6c7; margin:0; padding:2rem; }
+    h1, h2 { color:#66fcf1; }
+    h2 { border-bottom:1px solid #1f2833; padding-bottom:0.25rem; margin-top:2rem; }
+    code { background:#1f2833; padding:0.1rem 0.3rem; border-radius:3px; }
+    .cmd { margin-bottom:0.4rem; }
+    .name { color:#f8f8f2; font-weight:600; }
+    .desc { color:#c5c6c7; margin-left:0.5rem; }
+    .category { margin-top:1rem; }
+  </style>
+</head>
+<body>
+  <h1>macOS Terminal Commands – Category Cheat Sheet</h1>
+  <p>Common macOS / Unix commands grouped by category, with short descriptions.</p>
+
+  <!-- Basic Navigation -->
+  <h2>Basic navigation</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>pwd</code></span><span class="desc">Print the current working directory.</span></div>
+    <div class="cmd"><span class="name"><code>cd</code></span><span class="desc">Change the current directory.</span></div>
+    <div class="cmd"><span class="name"><code>ls</code></span><span class="desc">List files and directories.</span></div>
+    <div class="cmd"><span class="name"><code>clear</code></span><span class="desc">Clear the terminal screen.</span></div>
+    <div class="cmd"><span class="name"><code>touch</code></span><span class="desc">Create an empty file or update its timestamp.</span></div>
+    <div class="cmd"><span class="name"><code>open</code></span><span class="desc">Open files, folders, or apps in the macOS GUI.</span></div>
+    <div class="cmd"><span class="name"><code>say</code></span><span class="desc">Speak text using macOS text‑to‑speech.</span></div>
+  </div>
+
+  <!-- File & Directory Management -->
+  <h2>File and directory management</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>mkdir</code></span><span class="desc">Create a new directory.</span></div>
+    <div class="cmd"><span class="name"><code>rmdir</code></span><span class="desc">Remove an empty directory.</span></div>
+    <div class="cmd"><span class="name"><code>rm</code></span><span class="desc">Remove files or directories (with options).</span></div>
+    <div class="cmd"><span class="name"><code>cp</code></span><span class="desc">Copy files or directories.</span></div>
+    <div class="cmd"><span class="name"><code>mv</code></span><span class="desc">Move or rename files and directories.</span></div>
+    <div class="cmd"><span class="name"><code>cat</code></span><span class="desc">Print file contents to standard output.</span></div>
+    <div class="cmd"><span class="name"><code>less</code></span><span class="desc">View text files interactively (scroll, search).</span></div>
+    <div class="cmd"><span class="name"><code>more</code></span><span class="desc">Simple pager to view text files.</span></div>
+    <div class="cmd"><span class="name"><code>head</code></span><span class="desc">Show the first lines of a file.</span></div>
+    <div class="cmd"><span class="name"><code>tail</code></span><span class="desc">Show the last lines of a file.</span></div>
+    <div class="cmd"><span class="name"><code>chmod</code></span><span class="desc">Change file or directory permissions.</span></div>
+    <div class="cmd"><span class="name"><code>chown</code></span><span class="desc">Change file or directory owner.</span></div>
+    <div class="cmd"><span class="name"><code>stat</code></span><span class="desc">Display detailed file status information.</span></div>
+    <div class="cmd"><span class="name"><code>find</code></span><span class="desc">Search for files and directories by criteria.</span></div>
+    <div class="cmd"><span class="name"><code>grep</code></span><span class="desc">Search text using patterns (regular expressions).</span></div>
+    <div class="cmd"><span class="name"><code>diff</code></span><span class="desc">Compare files line by line.</span></div>
+    <div class="cmd"><span class="name"><code>tar</code></span><span class="desc">Create or extract tar archives.</span></div>
+    <div class="cmd"><span class="name"><code>zip</code></span><span class="desc">Compress files into a ZIP archive.</span></div>
+    <div class="cmd"><span class="name"><code>unzip</code></span><span class="desc">Extract files from a ZIP archive.</span></div>
+  </div>
+
+  <!-- System Information & Monitoring -->
+  <h2>System information and monitoring</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>top</code></span><span class="desc">Live process and resource usage monitor.</span></div>
+    <div class="cmd"><span class="name"><code>ps</code></span><span class="desc">List running processes.</span></div>
+    <div class="cmd"><span class="name"><code>whoami</code></span><span class="desc">Show the current user name.</span></div>
+    <div class="cmd"><span class="name"><code>uname</code></span><span class="desc">Display basic system information.</span></div>
+    <div class="cmd"><span class="name"><code>sw_vers</code></span><span class="desc">Show macOS version details.</span></div>
+    <div class="cmd"><span class="name"><code>system_profiler</code></span><span class="desc">Detailed hardware and software report.</span></div>
+    <div class="cmd"><span class="name"><code>df</code></span><span class="desc">Report disk space usage.</span></div>
+    <div class="cmd"><span class="name"><code>du</code></span><span class="desc">Show directory and file sizes.</span></div>
+    <div class="cmd"><span class="name"><code>pmset</code></span><span class="desc">Configure power management settings.</span></div>
+  </div>
+
+  <!-- Process & Job Control -->
+  <h2>Process and job control</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>kill</code></span><span class="desc">Send signals to processes (often to terminate).</span></div>
+    <div class="cmd"><span class="name"><code>killall</code></span><span class="desc">Kill processes by name.</span></div>
+    <div class="cmd"><span class="name"><code>bg</code></span><span class="desc">Resume a job in the background.</span></div>
+    <div class="cmd"><span class="name"><code>fg</code></span><span class="desc">Bring a job to the foreground.</span></div>
+    <div class="cmd"><span class="name"><code>jobs</code></span><span class="desc">List active jobs in the current shell.</span></div>
+    <div class="cmd"><span class="name"><code>nice</code></span><span class="desc">Start a process with modified priority.</span></div>
+    <div class="cmd"><span class="name"><code>renice</code></span><span class="desc">Change priority of running processes.</span></div>
+    <div class="cmd"><span class="name"><code>nohup</code></span><span class="desc">Run a command immune to hangups/logouts.</span></div>
+  </div>
+
+  <!-- Networking -->
+  <h2>Networking</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>ping</code></span><span class="desc">Test network connectivity to a host.</span></div>
+    <div class="cmd"><span class="name"><code>ifconfig</code></span><span class="desc">View and configure network interfaces.</span></div>
+    <div class="cmd"><span class="name"><code>networksetup</code></span><span class="desc">Configure macOS network settings.</span></div>
+    <div class="cmd"><span class="name"><code>curl</code></span><span class="desc">Transfer data via URLs (HTTP, FTP, etc.).</span></div>
+    <div class="cmd"><span class="name"><code>ssh</code></span><span class="desc">Secure remote login to another machine.</span></div>
+    <div class="cmd"><span class="name"><code>scp</code></span><span class="desc">Securely copy files between hosts.</span></div>
+    <div class="cmd"><span class="name"><code>netstat</code></span><span class="desc">Network connections, routing tables, stats.</span></div>
+    <div class="cmd"><span class="name"><code>dig</code></span><span class="desc">DNS lookup and query tool.</span></div>
+    <div class="cmd"><span class="name"><code>nslookup</code></span><span class="desc">Simple DNS query utility.</span></div>
+    <div class="cmd"><span class="name"><code>traceroute</code></span><span class="desc">Trace the route packets take to a host.</span></div>
+    <div class="cmd"><span class="name"><code>arp</code></span><span class="desc">View or modify the ARP table.</span></div>
+  </div>
+
+  <!-- Users & Permissions -->
+  <h2>Users and permissions</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>sudo</code></span><span class="desc">Run commands with superuser privileges.</span></div>
+    <div class="cmd"><span class="name"><code>su</code></span><span class="desc">Switch to another user account.</span></div>
+    <div class="cmd"><span class="name"><code>id</code></span><span class="desc">Show user and group IDs.</span></div>
+    <div class="cmd"><span class="name"><code>groups</code></span><span class="desc">List groups a user belongs to.</span></div>
+    <div class="cmd"><span class="name"><code>passwd</code></span><span class="desc">Change a user password.</span></div>
+    <div class="cmd"><span class="name"><code>dscl</code></span><span class="desc">Interact with macOS directory services.</span></div>
+    <div class="cmd"><span class="name"><code>dscacheutil</code></span><span class="desc">Inspect or flush directory service caches.</span></div>
+  </div>
+
+  <!-- Disk & File System -->
+  <h2>Disk and file system</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>diskutil</code></span><span class="desc">Manage disks, partitions, and volumes.</span></div>
+    <div class="cmd"><span class="name"><code>fstyp</code></span><span class="desc">Identify the filesystem type of a device.</span></div>
+    <div class="cmd"><span class="name"><code>mount</code></span><span class="desc">Mount a filesystem or volume.</span></div>
+    <div class="cmd"><span class="name"><code>umount</code></span><span class="desc">Unmount a filesystem or volume.</span></div>
+    <div class="cmd"><span class="name"><code>fsck</code></span><span class="desc">Check and repair filesystem consistency.</span></div>
+    <div class="cmd"><span class="name"><code>hdiutil</code></span><span class="desc">Create and manage disk images (.dmg).</span></div>
+    <div class="cmd"><span class="name"><code>tmutil</code></span><span class="desc">Control and query Time Machine backups.</span></div>
+  </div>
+
+  <!-- macOS-Specific Utilities -->
+  <h2>macOS‑specific utilities</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>defaults</code></span><span class="desc">Read and write macOS preference values.</span></div>
+    <div class="cmd"><span class="name"><code>plutil</code></span><span class="desc">Convert and validate property list (.plist) files.</span></div>
+    <div class="cmd"><span class="name"><code>mdfind</code></span><span class="desc">Search files using Spotlight metadata.</span></div>
+    <div class="cmd"><span class="name"><code>mdutil</code></span><span class="desc">Manage Spotlight indexing on volumes.</span></div>
+    <div class="cmd"><span class="name"><code>osascript</code></span><span class="desc">Run AppleScript or JavaScript for Automation.</span></div>
+    <div class="cmd"><span class="name"><code>launchctl</code></span><span class="desc">Manage launchd services and agents.</span></div>
+    <div class="cmd"><span class="name"><code>airport</code></span><span class="desc">Hidden Wi‑Fi diagnostics tool (in /System/Library/CoreServices).</span></div>
+    <div class="cmd"><span class="name"><code>screencapture</code></span><span class="desc">Take screenshots from the command line.</span></div>
+    <div class="cmd"><span class="name"><code>pbcopy</code></span><span class="desc">Copy stdin to the macOS clipboard.</span></div>
+    <div class="cmd"><span class="name"><code>pbpaste</code></span><span class="desc">Paste clipboard contents to stdout.</span></div>
+    <div class="cmd"><span class="name"><code>spctl</code></span><span class="desc">Query or manage Gatekeeper security policy.</span></div>
+  </div>
+
+  <!-- Developer Tools -->
+  <h2>Developer tools</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>xcode-select</code></span><span class="desc">Manage active Xcode developer directory.</span></div>
+    <div class="cmd"><span class="name"><code>xcodebuild</code></span><span class="desc">Build and test Xcode projects.</span></div>
+    <div class="cmd"><span class="name"><code>clang</code></span><span class="desc">C/C++/Objective‑C compiler.</span></div>
+    <div class="cmd"><span class="name"><code>gcc</code></span><span class="desc">GNU C compiler (if installed).</span></div>
+    <div class="cmd"><span class="name"><code>make</code></span><span class="desc">Build automation using Makefiles.</span></div>
+    <div class="cmd"><span class="name"><code>git</code></span><span class="desc">Distributed version control system.</span></div>
+    <div class="cmd"><span class="name"><code>swift</code></span><span class="desc">Swift language compiler and REPL.</span></div>
+    <div class="cmd"><span class="name"><code>python</code></span><span class="desc">Python interpreter (version depends on system).</span></div>
+    <div class="cmd"><span class="name"><code>ruby</code></span><span class="desc">Ruby interpreter.</span></div>
+    <div class="cmd"><span class="name"><code>node</code></span><span class="desc">Node.js JavaScript runtime.</span></div>
+  </div>
+
+  <!-- Shell Built-ins -->
+  <h2>Shell built‑ins (zsh / bash)</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>echo</code></span><span class="desc">Print text or variable values.</span></div>
+    <div class="cmd"><span class="name"><code>export</code></span><span class="desc">Set environment variables for child processes.</span></div>
+    <div class="cmd"><span class="name"><code>alias</code></span><span class="desc">Create command shortcuts.</span></div>
+    <div class="cmd"><span class="name"><code>unalias</code></span><span class="desc">Remove command aliases.</span></div>
+    <div class="cmd"><span class="name"><code>history</code></span><span class="desc">Show or manage command history.</span></div>
+    <div class="cmd"><span class="name"><code>set</code></span><span class="desc">Set shell options and positional parameters.</span></div>
+    <div class="cmd"><span class="name"><code>unset</code></span><span class="desc">Remove shell variables or functions.</span></div>
+    <div class="cmd"><span class="name"><code>read</code></span><span class="desc">Read a line of input into a variable.</span></div>
+    <div class="cmd"><span class="name"><code>test</code></span><span class="desc">Evaluate expressions (used in conditionals).</span></div>
+  </div>
+
+  <!-- Advanced / Power Commands -->
+  <h2>Advanced and power commands</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>sed</code></span><span class="desc">Stream editor for filtering and transforming text.</span></div>
+    <div class="cmd"><span class="name"><code>awk</code></span><span class="desc">Pattern scanning and text processing language.</span></div>
+    <div class="cmd"><span class="name"><code>perl</code></span><span class="desc">General‑purpose scripting language.</span></div>
+    <div class="cmd"><span class="name"><code>jq</code></span><span class="desc">Command‑line JSON processor (if installed).</span></div>
+    <div class="cmd"><span class="name"><code>env</code></span><span class="desc">Run a command with a modified environment.</span></div>
+    <div class="cmd"><span class="name"><code>crontab</code></span><span class="desc">Edit or view cron scheduled tasks.</span></div>
+  </div>
+
+  <!-- Package Managers -->
+  <h2>Package managers (optional)</h2>
+  <div class="category">
+    <div class="cmd"><span class="name"><code>brew</code></span><span class="desc">Homebrew package manager for macOS.</span></div>
+    <div class="cmd"><span class="name"><code>port</code></span><span class="desc">MacPorts package manager.</span></div>
+    <div class="cmd"><span class="name"><code>npm</code></span><span class="desc">Node.js package manager.</span></div>
+    <div class="cmd"><span class="name"><code>pip</code></span><span class="desc">Python package manager.</span></div>
+    <div class="cmd"><span class="name"><code>gem</code></span><span class="desc">Ruby package manager.</span></div>
+  </div>
+
+  <hr />
+  <p style="font-size:0.85rem;color:#7f8c8d;">
+    Tip: to list all commands installed on your Mac, you can run:
+    <code>ls /bin /sbin /usr/bin /usr/sbin /usr/local/bin</code>
+  </p>
+</body>
+</html>
